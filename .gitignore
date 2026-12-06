@@ -1,0 +1,37 @@
+# Generated lifted C shards & CFG dumps from retail PC binaries (never commit)
+/generated/
+/game_bins/
+
+# Retail game data & binaries
+*.DAT
+*.DAT*
+*.dat
+*.dat*
+*.exe
+*.dll
+*.bik
+*.ico
+*.zip
+
+# Build outputs & Android Studio / Gradle local state
+*.apk
+*.aab
+/build/
+android/.gradle/
+android/build/
+android/app/build/
+android/app/.cxx/
+android/local.properties
+.idea/
+
+# Runtime saves, caches, and logs
+CachedShaders/
+save/
+log.txt
+
+# Python & OS artifacts
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+Thumbs.db
